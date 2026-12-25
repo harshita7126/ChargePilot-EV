@@ -80,7 +80,7 @@ class Config:
     DIAGNOSTIC_PROVIDER_MODE = (os.getenv("DIAGNOSTIC_PROVIDER_MODE") or "simulated").strip().lower()
     JIRA_ENABLED = os.getenv("JIRA_ENABLED", "0") == "1"
     JIRA_SITE_URL = (
-        os.getenv("JIRA_SITE_URL", "https://snehapriyachavan.atlassian.net")
+        os.getenv("JIRA_SITE_URL", "https://chargepilot-harshita.atlassian.net")
         .strip()
         .rstrip("/")
     )

@@ -81,7 +81,7 @@ def _ticket():
 
 def _client(session):
     return JiraClient(
-        site_url="https://snehapriyachavan.atlassian.net",
+        site_url="https://chargepilot-harshita.atlassian.net",
         project_key="CHAR",
         email="jira-bot@example.com",
         api_token="test-token",
@@ -315,6 +315,6 @@ def test_jira_reference_is_stored_once_and_shown_in_ticket_and_dashboard(tmp_pat
 
     assert detail.status_code == 200
     assert b"CHAR-17" in detail.data
-    assert b"https://snehapriyachavan.atlassian.net/browse/CHAR-17" in detail.data
+    assert b"https://chargepilot-harshita.atlassian.net/browse/CHAR-17" in detail.data
     assert dashboard.status_code == 200
     assert b"CHAR-17" in dashboard.data
